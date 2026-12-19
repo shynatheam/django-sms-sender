@@ -1,5 +1,11 @@
 # 📱 Django SMS Sender
 
+<p align="center">   \*\*A simple and user-friendly SMS sending web application powered by Django and the SimGate API.\*\* \</p>
+
+<p align="center">   ![Python]\([https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white))   ![Django]\([https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white](https://img.shields.io/badge/Django-092E20?style=for-the-badge\&logo=django\&logoColor=white))   ![Bootstrap]\([https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge\&logo=bootstrap\&logoColor=white))   ![SQLite]\([https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge\&logo=sqlite\&logoColor=white)) \</p>
+
+---
+
 ## ✨ About the Project
 
 **Django SMS Sender** is a web-based application developed for the IT 120 course assignment. It allows users to send SMS messages through the SimGate API using a simple web interface.
@@ -154,6 +160,13 @@ This project integrates with the **SimGate SMS API** to process SMS requests.
 - Django CSRF protection is used for form submissions.
 - `.env.example` provides configuration placeholders without exposing credentials.
 
+## 👥 Group Members
+
+| Member     | Responsibility            |
+| ---------- | ------------------------- |
+| [Member 1] | [Assigned responsibility] |
+| [Member 2] | [Assigned responsibility] |
+| [Member 3] | [Assigned responsibility] |
 
 ## 🎓 Academic Information
 
@@ -166,4 +179,4 @@ This project integrates with the **SimGate SMS API** to process SMS requests.
 
 <p align="center">   \*\*Developed with ❤️ using Python and Django\*\* \</p>
 
-<p align="center">   © 2026 Django SMS Sender — IT 120 Group Project </p>
+<p align="center">   © 2026 Django SMS Sender — IT 120 Group Project \</p>
