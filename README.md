@@ -154,13 +154,6 @@ This project integrates with the **SimGate SMS API** to process SMS requests.
 - Django CSRF protection is used for form submissions.
 - `.env.example` provides configuration placeholders without exposing credentials.
 
-## 👥 Group Members
-
-| Member     | Responsibility            |
-| ---------- | ------------------------- |
-| [Member 1] | [Assigned responsibility] |
-| [Member 2] | [Assigned responsibility] |
-| [Member 3] | [Assigned responsibility] |
 
 ## 🎓 Academic Information
 
@@ -171,6 +164,6 @@ This project integrates with the **SimGate SMS API** to process SMS requests.
 
 ---
 
-\<p align="center">   \*\*Developed with ❤️ using Python and Django\*\* \</p>
+<p align="center">   \*\*Developed with ❤️ using Python and Django\*\* \</p>
 
-\<p align="center">   © 2026 Django SMS Sender — IT 120 Group Project \</p>
+<p align="center">   © 2026 Django SMS Sender — IT 120 Group Project </p>
