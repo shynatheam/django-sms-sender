@@ -175,6 +175,6 @@ This project integrates with the **SimGate SMS API** to process SMS requests.
 
 ---
 
-<p align="center">   \*\*Developed with ❤️ using Python and Django\*\* \</p>
+<p align="center">   Developed with ❤️ using Python and Django</p>
 
-<p align="center">   © 2026 Django SMS Sender — IT 120 Group Project \</p>
+<p align="center">   © 2026 Django SMS Sender — IT 120 Group Project </p>
